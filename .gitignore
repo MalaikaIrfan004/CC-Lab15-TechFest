@@ -1,0 +1,25 @@
+# Terraform local files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform/terraform.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Private keys and credentials
+*.pem
+*.key
+*.pub
+.aws/
+.ssh/
+
+# Ansible temporary files
+*.retry
+
+# Operating system files
+.DS_Store
+Thumbs.db

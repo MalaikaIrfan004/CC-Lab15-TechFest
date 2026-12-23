@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechFest - AWS Deployment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            display: inline-block;
+        }
+        h1 { color: #1d4ed8; }
+        p { color: #333; font-size: 18px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to TechFest!</h1>
+        <p>Website successfully deployed using Terraform and Ansible.</p>
+        <p>Server Hostname: <strong>{{ ansible_hostname }}</strong></p>
+    </div>
+</body>
+</html>
